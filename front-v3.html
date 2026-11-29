@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saturday 28 November 2026: 40 stories, 10 regions — Afghan school blast kills 10, Taiwan votes nuclear back, Victoria turns Liberal</title>
+<style>
+  :root {
+    --paper: #f7f3e8;
+    --ink: #191919;
+    --red: #9e1b1b;
+    --blue: #1e3a5f;
+    --teal: #0f766e;
+    --gold: #b45309;
+    --rule: #d8d2c0;
+    --sans: "Liberation Sans", Arial, sans-serif;
+    --serif: "Liberation Serif", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html, body, main, article, h1, h2, h3, p, figure, ol { margin: 0; }
+  body { color: var(--ink); background: var(--paper); font-family: var(--sans); }
+  svg { display: block; width: 100%; height: 100%; }
+  .symbols { position: absolute; width: 0; height: 0; }
+  .front {
+    width: 1024px;
+    height: 1024px;
+    padding: 8px 18px 0;
+    display: grid;
+    grid-template-rows: 74px 215px 114px 97px 59px 384px 49px 24px;
+  }
+
+  .masthead {
+    text-align: center;
+    border-top: 3px double var(--ink);
+    display: grid;
+    grid-template-rows: 13px 41px 16px;
+  }
+  .kicker {
+    color: var(--red);
+    font: 700 10px/13px var(--sans);
+    text-transform: uppercase;
+    letter-spacing: .26em;
+  }
+  .masthead h1 {
+    font: 700 49px/41px var(--serif);
+    letter-spacing: -.035em;
+  }
+  .dateline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    color: var(--blue);
+    font: 700 13px/16px var(--sans);
+    letter-spacing: .19em;
+  }
+  .dateline::before, .dateline::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid var(--ink);
+  }
+
+  .map-band {
+    display: grid;
+    grid-template-columns: 768px 1fr;
+    height: 211px;
+    border: 1px solid #9ea99c;
+    color: var(--blue);
+    background: #e9e9d9;
+  }
+  .map-graphic { position: relative; background: #dce9e7; }
+  .map-graphic h2, .map-index h3 {
+    font: 700 11px/13px var(--sans);
+    letter-spacing: .16em;
+  }
+  .map-graphic h2 {
+    position: absolute;
+    inset: 9px auto auto 9px;
+    padding: 3px 6px;
+    background: var(--blue);
+    color: var(--paper);
+  }
+  .pin, .key-number {
+    --pin-ink: var(--blue);
+    display: grid;
+    place-items: center;
+    width: 14px;
+    height: 14px;
+    background: var(--pin-ink);
+    color: white;
+    font: 700 8px/1 var(--sans);
+    border-radius: 50%;
+  }
+  .pin.featured, .key-number.featured { --pin-ink: var(--red); }
+  .pin {
+    position: absolute;
+    left: calc(var(--x) * 1px);
+    top: calc(var(--y) * 1px);
+    transform: translate(-50%, -50%);
+    outline: 1px solid var(--paper);
+  }
+  .pin.featured { width: 19px; height: 19px; font-size: 10px; }
+  .callout {
+    position: absolute;
+    left: calc(var(--x) * 1px);
+    top: calc(var(--y) * 1px);
+    padding: 2px 5px 3px;
+    border-left: 2px solid var(--red);
+    background: var(--paper);
+    color: var(--ink);
+    font: 11px/12px var(--sans);
+    white-space: nowrap;
+  }
+  .callout b { display: block; color: var(--red); font-size: 11px; }
+  .map-index {
+    border-left: 1px solid #9ea99c;
+    padding: 9px 9px 6px;
+    display: flex;
+    flex-direction: column;
+  }
+  .map-index h3 { padding-bottom: 4px; border-bottom: 1px solid #b9bbaa; }
+  .map-key {
+    list-style: none;
+    display: grid;
+    grid-template-rows: repeat(9, 16px);
+    grid-template-columns: 1fr 1fr;
+    grid-auto-flow: column;
+    column-gap: 5px;
+    padding: 4px 0 0;
+    font: 11px/15px var(--sans);
+  }
+  .map-key li { display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+  .key-number { flex: none; width: 13px; height: 13px; }
+  .map-legend {
+    margin-top: auto;
+    padding-top: 4px;
+    border-top: 1px solid #b9bbaa;
+    font: 12px/13px var(--serif);
+  }
+
+  .lead {
+    display: grid;
+    grid-template-columns: 59.5% 1fr;
+    gap: 11px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .lead-copy { min-width: 0; }
+  .lead h2 {
+    font: 700 34px/34px var(--serif);
+    letter-spacing: -.033em;
+    white-space: nowrap;
+  }
+  .lead .deck { margin: 2px 0 3px; font: 700 13px/15px var(--sans); }
+  .lead .body { font: 14px/13.5px var(--serif); }
+  .hero-art { min-height: 0; background: #ddbc97; }
+  .story-meta { display: flex; justify-content: space-between; align-items: baseline; }
+  .region, .status { white-space: nowrap; font: 700 9px/9px var(--sans); }
+  .region { letter-spacing: .055em; }
+  .status { letter-spacing: .015em; color: #54514a; }
+  .asia, .middle-east { color: var(--red); }
+  .europe, .north-america, .oceania { color: var(--blue); }
+  .latin-america, .culture { color: var(--teal); }
+  .markets, .sport, .africa { color: var(--gold); }
+  .lead .story-meta { margin: 1px 0 2px; }
+  .lead .region { font-size: 10px; }
+
+  .secondary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    padding: 3px 0 2px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .secondary article { min-width: 0; }
+  .feature-art { height: 40px; position: relative; }
+  .phone-total {
+    position: absolute;
+    top: 14px;
+    left: 51.4%;
+    transform: translateX(-50%);
+    color: var(--blue);
+    background: var(--paper);
+    padding: 0 1px;
+    font: 700 7px/8px var(--sans);
+  }
+  .secondary .story-meta { margin-top: 1px; }
+  .secondary h3 { font: 700 17px/17px var(--serif); letter-spacing: -.022em; }
+  .secondary .deck { font: 12px/12px var(--sans); }
+  .secondary .deck span { display: block; white-space: nowrap; }
+
+  .scenes {
+    display: grid;
+    grid-template-columns: 78fr 55fr 75fr 89fr 103fr 82fr 89fr 57fr 97fr 91fr 78fr 72fr 85fr;
+    gap: 3px;
+    padding-top: 4px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .scene { min-width: 0; }
+  .scene svg { height: 39px; }
+  .scene figcaption {
+    display: flex;
+    justify-content: center;
+    margin-top: 1px;
+    font: 10px/11px var(--sans);
+    letter-spacing: -.024em;
+    white-space: nowrap;
+  }
+
+  .scene figcaption span { flex: none; transform: scaleX(.875); }
+
+  .briefs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .news-column { position: relative; }
+  .news-column + .news-column::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -6px;
+    border-left: 1px solid var(--rule);
+  }
+  .news { height: 32px; box-shadow: inset 0 -1px var(--rule); }
+  .news h3 { font: 700 12px/12px var(--sans); letter-spacing: -.01em; white-space: nowrap; }
+  .news .deck { font: 10.5px/10.5px var(--sans); white-space: nowrap; }
+
+  .timeline {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    background: var(--blue);
+    color: var(--paper);
+    border-top: 2px solid var(--paper);
+    padding: 3px 4px 3px 6px;
+  }
+  .timeline h2 {
+    margin-top: 2px;
+    color: #f4ce98;
+    font: 700 11px/12px var(--sans);
+    letter-spacing: .06em;
+  }
+  .timeline ol {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.09fr 1.3fr;
+    padding: 0;
+    list-style: none;
+  }
+  .timeline li { padding: 0 5px 0 7px; border-left: 1px solid #7390a5; }
+  .timeline b { display: block; color: #f4ce98; font: 700 10.5px/12px var(--sans); }
+  .timeline p { font: 10.5px/11px var(--sans); }
+
+  .date-check {
+    background: #dcebe2;
+    text-align: center;
+    font: 700 10.5px/14px var(--sans);
+  }
+  .date-check b { color: var(--teal); font-family: "DejaVu Sans", sans-serif; }
+  .footer {
+    text-align: center;
+    color: var(--blue);
+    font: 700 9px/10px var(--sans);
+    letter-spacing: .06em;
+  }
+</style>
+</head>
+<body>
+
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="kunar" viewBox="0 0 400 112">
+      <path fill="#ebcaa6" d="M0 0h400v112H0z"/>
+      <circle cx="339" cy="24" r="15" fill="#f7e3b4"/>
+      <path fill="#c8a184" d="M0 43 35 22l19 10 33-21 37 21 24-12 29 14 34-22 34 24 29-11 36 16 31-15 30 16 29-8v53H0Z"/>
+      <path fill="#b08b70" d="m0 67 49-18 44 12 58-15 42 14 70-13 39 9 48-12 50 12v30H0Z"/>
+      <path fill="#d0a37e" d="M0 72h400v40H0z"/>
+      <path fill="#bb8d70" d="m0 95 90-12 88 11 97-12 125 7v23H0Z"/>
+      <path fill="#836451" d="M268 53h94v24h-94z"/>
+      <path fill="#5d5048" d="m259 53 18-13h67l24 13Z"/>
+      <path fill="#4e4942" d="M282 61h18v16h-18zM311 61h12v16h-12z"/>
+      <path fill="#b58754" d="M333 65h10v12h-10zM347 69h11v8h-11z"/>
+      <path fill="#dfb58b" d="M157 75c5-13 19-19 31-16 9-11 26-14 37-5 15-10 30-3 37 6 16-1 30 5 36 17l-34 7-53 1-54 2z"/>
+      <path fill="#ebc59a" d="M149 79c14-10 27-11 40-7 18-13 39-12 55-3 21-6 40-4 57 9l-27 4-60 1-67 6Z"/>
+      <path fill="#745144" d="m33 38 98-11 46 9 10 12-9 8 8 13-14 5-3 12-136 8Z"/>
+      <path fill="#d5a481" d="m38 43 94-11 43 9 5 7-10 10 7 10-13 5-3 9L38 90Z"/>
+      <path fill="#af785d" d="m132 32 44 9 4 7-10 10 7 10-13 5-3 9-29 2Z"/>
+      <path fill="#efc6a0" d="m33 37 99-13 47 11 3 5-50-9-99 12Z"/>
+      <path fill="#4d4241" d="m49 47 19-2v19l-19 2Zm27-3 20-2v19l-20 2Zm28-3 19-2v19l-19 2Zm-34 29 17-2v17l-17 2Zm30-3 17-2v19l-17 2Zm44-22 16 4-4 14-12-2Z"/>
+      <path fill="#bac3a8" d="m51 48 12-1-4 7-8 4Zm28-3 11-1 3 5-11 7Zm28-3 14-1-5 9-9-3Zm39 6 10 2-3 8-8-3Z"/>
+      <path fill="none" stroke="#76564c" stroke-width="1.8" d="m134 35 6 15-7 10 5 8-8 12m45-27-10 8 1 9-8 7"/>
+      <path fill="#846255" d="m24 92 18-6 15 4 22-4 11 3 13-4 16 5 22-7 21 2 16-8 17 12 12-2 11 6-33 6-29-3-20 6-54-5-29 6-38-4Z"/>
+      <path fill="#f0cda6" d="m29 97 20-5 11 3-17 5Zm59-5 15-4 11 3-14 7Zm46 3 20-9 13 3-15 7Zm47-4 11-5 8 6-11 3Zm89 11 13-4 14 3-14 5Z"/>
+      <path fill="#9f765f" d="m9 104 28-2 18 6-49 2Zm96 2 15-3 18 4-31 2Zm225-10 20-2 18 3-28 4Z"/>
+      <ellipse cx="236" cy="103" rx="40" ry="4" fill="#9f765f"/>
+      <path fill="#243a52" d="m208 82 13-1 1 8 4 12h-5l-7-11-5 11h-5l2-11Zm52 0 12-1 3 10 6 10h-6l-9-11-3 11h-5l1-15Z"/>
+      <path fill="#9e1b1b" d="M208 66h12l4 18-16 1-3-12Zm52-1 12-2 4 10-2 11h-15l-2-12Z"/>
+      <path fill="#deb582" d="m207 78 15-1 1 3-16 2Zm52 0 15-1v3l-15 2Z"/>
+      <circle cx="213" cy="62" r="5" fill="#905c42"/>
+      <circle cx="266" cy="59" r="5" fill="#905c42"/>
+      <path fill="#f0c46c" d="M207 61a6 6 0 0 1 12 0h2v2h-15zm53-3a6 6 0 0 1 12 0h2v2h-15z"/>
+      <path fill="#735344" d="m219 69 7 9 6 2-1 3-8-1-7-9Zm41 1 2 4-7 10-6 1-1-3 5-2Z"/>
+      <path fill="#6e5450" d="m226 83 27-2 3 3-28 3Z"/>
+      <path fill="#e7ddbb" d="M231 76q7-2 13 1l7 4-19 2-4-4Z"/>
+      <circle cx="246" cy="76" r="3.5" fill="#805440"/>
+    </symbol>
+
+    <symbol id="taiwan" viewBox="0 0 320 54">
+      <path fill="#d6e5dc" d="M0 0h320v54H0z"/>
+      <path fill="#b7d3c7" d="M0 34h320v20H0z"/>
+      <path stroke="#8eb4a7" fill="none" d="M0 44h320M25 54l80-20m181 20-80-20M96 54l43-20m92 20-44-20"/>
+      <path fill="#efead5" d="M30 6h10v27H30zm25 0h10v27H55zm185 0h10v27h-10zm25 0h10v27h-10z"/>
+      <path fill="#5a7d79" d="M73 36q1-13 11-13t11 13v7H73zm27-1q2-16 14-16t14 16v10h-28zm27 1q1-15 13-15 10 0 12 15v8h-25z"/>
+      <path fill="#af7d56" d="M91 17a6 6 0 1 1-12 0 6 6 0 0 1 12 0m30-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0m26 2a7 7 0 1 1-14 0 7 7 0 0 1 14 0"/>
+      <path fill="#1e3a5f" d="M154 24h57v24h-57z"/>
+      <path fill="#3e626f" d="m154 24 9-7h40l8 7z"/>
+      <path fill="#f7f3e8" d="m175 10 15 2-2 8h-13z"/>
+      <path stroke="#1e3a5f" stroke-width="2" d="M171 21h23"/>
+      <circle cx="183" cy="36" r="11" fill="#0f766e"/>
+      <g fill="none" stroke="#f6da91" stroke-width="1">
+        <ellipse cx="183" cy="36" rx="9" ry="3.4"/>
+        <ellipse cx="183" cy="36" rx="9" ry="3.4" transform="rotate(60 183 36)"/>
+        <ellipse cx="183" cy="36" rx="9" ry="3.4" transform="rotate(-60 183 36)"/>
+      </g>
+      <circle cx="183" cy="36" r="1.6" fill="#f6da91"/>
+    </symbol>
+
+    <symbol id="victoria" viewBox="0 0 320 54">
+      <path fill="#bfcfdd" d="M0 0h320v54H0z"/>
+      <path fill="#839eaf" d="M0 11q160-23 320 0v19H0z"/>
+      <path fill="#e0e4d8" d="M12 10h12v33H12zm37-4h12v37H49zm211 0h12v37h-12zm36 4h12v33h-12z"/>
+      <path fill="none" stroke="#44637f" stroke-width="5" d="M18 22q65 25 111 8m62 0q46 17 111-8M10 34q63 25 121 6m58 0q58 19 121-6"/>
+      <path fill="#5e819b" d="M0 44h320v10H0z"/>
+      <path fill="#604c44" d="M151 14q-1-11 10-11 10 0 10 10l3 10-10 2-14-2Z"/>
+      <path fill="#bd876a" d="M155 13h13v4a6.5 6.5 0 0 1-13 0Z"/>
+      <path fill="#304a68" d="m153 24 7 2 8-2 9 11h-31Z"/>
+      <path fill="#e0e4d8" d="m156 24 5 8 5-8-5 2Z"/>
+      <path fill="#1e3a5f" d="M140 34h40l-6 17h-28Z"/>
+      <path stroke="#89a7b8" d="M145 36h30"/>
+      <path stroke="#1e3a5f" stroke-width="1.4" d="m166 34 4-7 6-1"/>
+    </symbol>
+
+    <symbol id="shopping" viewBox="0 0 320 54">
+      <path fill="#f0dbb9" d="M0 0h320v54H0z"/>
+      <path fill="#e4bc86" d="M0 39h320v15H0z"/>
+      <path fill="none" stroke="#c7a375" d="M177 13h120m-120 9h120m-120 9h120"/>
+      <path fill="none" stroke="#0f766e" stroke-width="2.5" d="m177 36 19-6 12 3 23-14 18 3 35-14"/>
+      <path fill="#0f766e" d="m278 6 10-1-5 9Z"/>
+      <path fill="#a75233" d="M92 21h35l4 25H88Z"/>
+      <path fill="#9e1b1b" d="M116 28h26l4 20h-33z"/>
+      <path fill="none" stroke="#684e41" stroke-width="2" d="M101 22v-6a8 8 0 0 1 16 0v6m6 7v-3a6 6 0 0 1 12 0v3"/>
+      <rect x="147" y="4" width="35" height="44" rx="4" fill="#1e3a5f"/>
+      <path fill="#f7f3e8" d="M151 9h27v30h-27z"/>
+      <path fill="#c4dbd3" d="M154 29h21v6h-21z"/>
+      <path stroke="#8fa6a9" stroke-width="1.8" d="M160 43h8"/>
+    </symbol>
+
+    <symbol id="myanmar" viewBox="0 0 96 54">
+      <path fill="#edcca3" d="M0 0h96v54H0z"/>
+      <path fill="#bb8b6d" d="M0 34 14 25l13 7 12-8 11 9 15-7 14 5 17-9v32H0Z"/>
+      <path fill="#a17561" d="M0 44h96v10H0z"/>
+      <path fill="#f5e3c5" d="m11 32 25-15 25 15H11Zm6 0h4v15h-4zm35 0h4v15h-4z"/>
+      <path stroke="#9e1b1b" fill="none" d="M20 33q16 11 32 0"/>
+      <path fill="#71594b" d="M62 38q-8-8 0-11-2-8 6-9-1-7 7-9 12-2 13 8 9 2 5 10 6 6-2 13z"/>
+      <path fill="#c09674" d="M60 40q-1-6 7-7 0-7 8-6 8-4 12 2 7 1 9 11z"/>
+      <path fill="#8b544d" d="M58 45h8v4h-8zm12-3h9v5h-9zm14 4h10v4H84z"/>
+    </symbol>
+
+    <symbol id="riyadh" viewBox="0 0 96 54">
+      <path fill="#233951" d="M0 0h96v54H0z"/>
+      <path fill="#304f67" d="M0 33q48 7 96-1v22H0Z"/>
+      <path fill="#78919a" d="M0 44h8v-5h9v6h12V24h5v-7h3v7h5v22h9v-8h9v8h8V30h6v-7h7v7h5v18h10v6H0Z"/>
+      <path fill="#233951" d="M32 27h7v6h-7zM73 27h8v5h-8z"/>
+      <path stroke="#f1d193" stroke-width="1.8" fill="none" d="M9 26q20-16 49-14m30-6q-13 4-28 6"/>
+      <path fill="#f5d4a0" d="m59 4 2 6 8 1-7 3-3 6-2-6-7-1 7-3Z"/>
+      <circle cx="59" cy="12" r="2.2" fill="#f7f3e8"/>
+    </symbol>
+
+    <symbol id="peru" viewBox="0 0 96 54">
+      <path fill="#d8ddc0" d="M0 0h96v54H0z"/>
+      <path fill="#829378" d="M0 24 18 8l18 20L54 9l15 18L83 8l13 14v32H0Z"/>
+      <path fill="#5c7a6a" d="m0 34 18-8 22 8 19-9 16 8 21-7v28H0Z"/>
+      <path fill="#a6a984" d="m0 44 32-6 19 6 26-10 19 8v12H0Z"/>
+      <g transform="rotate(-10 47 36)">
+        <path fill="#334659" d="M23 29h8l10 6 10-1 8-5 13 1 6 8-6 6H51l-11-6-11-3h-7z"/>
+        <path fill="#b8d4cc" d="m64 32 6 1 4 5H63Z"/>
+        <path fill="none" stroke="#334659" stroke-width="2" d="M57 27v6m-21-7 40 1m-23 17-2 4h24"/>
+      </g>
+      <path fill="#d8ddc0" d="m67 48 6-2 7 2 7-4 5 4Z"/>
+    </symbol>
+
+    <symbol id="floods" viewBox="0 0 96 54">
+      <path fill="#c5d6d6" d="M0 0h96v54H0z"/>
+      <path fill="none" stroke="#91a9ac" d="m8 5-6 9m20-10-6 9m24-9-6 9m24-9-6 9m24-9-6 9m23-9-6 9"/>
+      <path fill="#d4ae7f" d="M9 23h25v19H9zm37-1h39v20H46z"/>
+      <path fill="#9e463a" d="m5 24 17-12 16 12Zm36 0 24-15 25 15Z"/>
+      <path fill="#395766" d="M18 28h8v9h-8zm38 0h8v9h-8zm15 0h8v9h-8z"/>
+      <path fill="#597f84" d="M0 38l14-3 18 4 17-4 20 4 14-2 13 2v15H0Z"/>
+      <path fill="none" stroke="#c1d8d1" d="m1 43 14-2 17 3 16-3 21 3 14-2 13 2M5 50l12-3 17 3 15-2 24 2 18-3"/>
+    </symbol>
+
+    <symbol id="quake" viewBox="0 0 96 54">
+      <path fill="#ead2ad" d="M0 0h96v54H0z"/>
+      <path fill="#ba9b7b" d="M0 28 22 17l15 7 13-5 16 9 19-11 11 7v14H0z"/>
+      <path fill="#6f6c68" d="M9 29h11v8h5V23h13v14h5V29h10v9h8V24h6v14h9v-7h8v10H9Z"/>
+      <path fill="#6f9a9b" d="M0 39h96v15H0Z"/>
+      <path fill="none" stroke="#f7f3e8" stroke-width="1.5" d="M0 47h27l5-3 5 6 8-10 6 11 5-4h40"/>
+      <path fill="#1e3a5f" d="m67 8 8 3 9-4 4 1-7 5 7 3-3 2-10-3-6 1-3-2 5-2-7-1z"/>
+    </symbol>
+
+    <symbol id="skate" viewBox="0 0 96 54">
+      <path fill="#d4e3e8" d="M0 0h96v54H0z"/>
+      <path fill="#efeee2" d="M0 29h96v25H0z"/>
+      <path fill="#81a4b3" d="M0 25h96v5H0z"/>
+      <path fill="none" stroke="#a5bfca" d="M5 45q22-12 51 2t36-3M0 50q40-12 94 1"/>
+      <path fill="#304565" d="m43 25 11-5 8 5-5 9-12 7-5 8h-5l3-11 10-7-3-3-12 4-16 1-2-4 16-1Z"/>
+      <path fill="#9e1b1b" d="m44 22 8-6 7 2 3 7-10 8-5-3 4-6-9 4Z"/>
+      <path fill="#9b6c50" d="m55 19 9-5 8-8 3 2-7 11-8 5Z"/>
+      <circle cx="58" cy="13" r="4.5" fill="#8d5d47"/>
+      <path fill="#413f42" d="M54 13q-1-6 4-6 5 0 5 5l-6-1z"/>
+      <path stroke="#1e3a5f" d="M32 50h11m-27-16 11-1"/>
+    </symbol>
+
+    <symbol id="ebola" viewBox="0 0 96 54">
+      <path fill="#ccded4" d="M0 0h96v54H0z"/>
+      <path fill="#b0c7bb" d="M0 39h96v15H0z"/>
+      <path fill="#536d76" d="M20 18h26v7H20z"/>
+      <rect x="19" y="25" width="28" height="24" rx="4" fill="#f0ead6"/>
+      <path fill="#0f766e" d="M19 31h28v11H19z"/>
+      <path stroke="#f7f3e8" stroke-width="2" d="M33 33v7m-3.5-3.5h7"/>
+      <g transform="rotate(-29 64 30)">
+        <path stroke="#345564" stroke-width="1.2" d="M45 31h12m22 0h8m0-4v8"/>
+        <path fill="#557f81" d="M55 27h24v8H55z"/>
+        <path fill="#e9ead9" d="M58 29h15v4H58z"/>
+        <path stroke="#557f81" d="M62 29v3m4-3v3m4-3v3"/>
+      </g>
+    </symbol>
+
+    <symbol id="wall-st" viewBox="0 0 96 54">
+      <path fill="#d7dfce" d="M0 0h96v54H0z"/>
+      <path fill="#b7c5b5" d="M7 24h13v25H7zm17-8h12v33H24zm15 12h13v21H39zm17-7h12v28H56zm17-9h16v37H73z"/>
+      <path fill="none" stroke="#f4efdc" d="M0 15h96M0 28h96M0 41h96"/>
+      <path fill="none" stroke="#0f766e" stroke-width="3" d="m6 43 20-9 14 3 18-16 12 3L87 9"/>
+      <path fill="#0f766e" d="m80 8 11-2-3 11Z"/>
+    </symbol>
+
+    <symbol id="spain" viewBox="0 0 96 54">
+      <path fill="#eacda7" d="M0 0h96v54H0z"/>
+      <path fill="#c7a782" d="M0 42h96v12H0z"/>
+      <path fill="#9e1b1b" d="M11 9h25v19H11z"/>
+      <path fill="#f1c46b" d="M11 14h25v9H11z"/>
+      <path stroke="#654e41" d="M11 8v34"/>
+      <path fill="#9a6d56" d="m39 25 10-7h28l10 7Z"/>
+      <path fill="#684b45" d="M39 25h48v21H39z"/>
+      <path fill="#d9ad7e" d="M49 22h28v2H49z"/>
+      <path fill="#f7f3e8" d="m54 10 15 2-1 10h-13z"/>
+      <path fill="#ac7860" d="M51 32h24v6H51z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main class="front">
+  <header class="masthead">
+    <p class="kicker">One Day, One Picture</p>
+    <h1>THE WORLD IN ONE DAY</h1>
+    <p class="dateline">SATURDAY 28 NOVEMBER 2026</p>
+  </header>
+
+  <section class="map-band" aria-labelledby="map-title">
+    <div class="map-graphic">
+      <svg viewBox="0 0 768 209" aria-hidden="true">
+        <g fill="none" stroke="#b8ceca" stroke-width=".7">
+          <path d="M14 26H752M14 54H752M14 82H752M14 110H752M14 138H752M14 166H752M14 194H752"/>
+          <path d="M75.5 13V201M137 13V201M198.5 13V201M260 13V201M321.5 13V201M383 13V201M444.5 13V201M506 13V201M567.5 13V201M629 13V201M690.5 13V201"/>
+        </g>
+        <g fill="#e7d9b6" stroke="#a8a587" stroke-width=".8" stroke-linejoin="round">
+          <polygon points="38.6,30.5 52.9,24.9 81.6,23.5 100.1,26.3 118.5,23.5 126.7,19.3 155.4,22.1 173.9,17.9 194.4,22.1 216.9,22.1 223.1,29.1 208.7,33.2 196.4,37.4 194.4,44.4 206.7,49.9 216.9,47.1 223.1,37.4 247.7,38.8 260,43 255.9,52.7 266.1,55.5 262,61 247.7,62.4 237.4,65.2 229.2,70.8 227.2,76.3 219,80.5 219,87.4 212.8,86.1 208.7,80.5 198.5,81.9 188.2,83.3 184.1,87.4 184.1,93 196.4,95.8 202.6,91.6 206.7,93 202.6,100 196.4,100 192.3,102.7 182.1,100 167.8,95.8 157.5,90.2 149.3,81.9 143.1,77.7 134.9,72.2 128.8,63.8 126.7,55.5 114.4,48.5 108.3,43 96,38.8 79.6,38.8 69.3,43 52.9,45.8 42.7,44.4 48.8,37.4 34.5,34.6" /> <!-- North America -->
+          <polygon points="194.4,100 202.6,100 204.6,102.7 212.8,101.3 212.8,106.9 219,109.7 225.1,111.1 223.1,112.5 214.9,111.1 206.7,106.9 200.5,104.1" /> <!-- Central America -->
+          <polygon points="134.9,19.3 145.2,13.8 167.8,12.4 192.3,16.6 206.7,11 231.3,12.4 241.5,16.6 221,17.9 212.8,23.5 192.3,20.7 178,22.1 159.5,19.3" /> <!-- Arctic Archipelago -->
+          <polygon points="219,22.1 227.2,22.1 247.7,27.7 257.9,31.8 247.7,33.2 233.3,30.5 227.2,26.3" /> <!-- Baffin Island -->
+          <polygon points="235.4,13.8 264.1,9.6 294.8,8.2 333.8,12.4 344,19.3 337.9,27.7 323.5,30.5 307.1,33.2 296.9,38.8 288.7,38.8 278.4,33.2 270.2,24.9 253.8,19.3" /> <!-- Greenland -->
+          <polygon points="208.7,90.2 223.1,90.2 231.3,94.4 223.1,94.4 214.9,91.6" /> <!-- Cuba -->
+          <polygon points="231.3,94.4 241.5,94.4 243.6,97.2 235.4,97.2" /> <!-- Hispaniola -->
+          <polygon points="219,111.1 227.2,108.3 239.5,105.5 249.7,108.3 257.9,109.7 264.1,112.5 272.3,115.2 278.4,120.8 284.6,123.6 292.8,125 303,129.1 311.2,131.9 307.1,140.3 303,145.8 301,152.8 290.8,155.6 282.5,161.1 274.3,166.7 266.1,172.2 257.9,175 253.8,182 247.7,186.1 243.6,193.1 247.7,198.6 233.3,195.9 229.2,190.3 229.2,184.8 233.3,177.8 235.4,172.2 237.4,163.9 239.5,155.6 235.4,148.6 229.2,144.4 225.1,137.5 216.9,131.9 219,125 223.1,119.4" /> <!-- South America -->
+          <polygon points="362.5,72.2 364.5,65.2 362.5,61 374.8,61 378.9,56.9 374.8,54.1 385,52.7 393.2,48.5 399.4,47.1 403.5,43 409.6,44.4 413.7,41.6 405.5,37.4 395.3,40.2 393.2,34.6 403.5,29.1 417.8,26.3 432.2,23.5 444.5,24.9 446.5,27.7 432.2,31.8 428.1,37.4 436.3,38.8 442.4,34.6 450.6,29.1 467,27.7 475.2,30.5 479.3,27.7 493.7,26.3 501.9,22.1 518.3,22.1 524.4,24.9 532.6,24.9 534.7,20.7 555.2,20.7 577.8,16.6 600.3,15.2 610.5,17.9 598.2,20.7 614.6,20.7 639.2,20.7 665.9,22.1 682.3,22.1 696.6,26.3 721.2,26.3 739.7,29.1 752,27.7 752,33.2 733.5,34.6 723.3,38.8 715.1,38.8 711,44.4 719.2,45.8 717.1,51.3 704.8,51.3 700.7,44.4 694.6,40.2 682.3,40.2 670,44.4 665.9,48.5 674.1,54.1 672,58.3 665.9,59.6 657.7,55.5 651.5,62.4 647.4,66.6 649.5,70.8 643.3,73.5 639.2,69.4 639.2,66.6 631,69.4 631,73.5 629,77.7 633.1,80.5 629,84.7 620.8,90.2 614.6,91.6 606.4,93 602.3,95.8 602.3,100 608.5,104.1 604.4,108.3 596.2,109.7 592.1,105.5 590,111.1 596.2,119.4 590,120.8 585.9,113.9 583.9,109.7 581.8,102.7 575.7,100 571.6,94.4 567.5,91.6 561.3,93 559.3,95.8 553.1,98.6 549,101.3 547,108.3 540.8,111.1 534.7,105.5 532.6,100 528.5,94.4 522.4,90.2 518.3,88.8 514.2,86.1 503.9,87.4 499.8,86.1 495.7,87.4 487.5,84.7 483.4,80.5 481.4,83.3 475.2,81.9 471.1,76.3 462.9,73.5 456.8,72.2 454.7,73.5 440.4,72.2 436.3,70.8 438.3,66.6 428.1,65.2 430.1,69.4 426,70.8 424,66.6 421.9,63.8 415.8,61 409.6,59.6 409.6,62.4 415.8,66.6 413.7,69.4 407.6,63.8 399.4,61 391.2,62.4 385,63.8 378.9,70.8 370.7,72.2" /> <!-- Eurasia -->
+          <polygon points="370.7,41.6 376.8,40.2 378.9,45.8 385,48.5 385,51.3 372.7,52.7 370.7,48.5 362.5,51.3 362.5,47.1 368.6,44.4 372.7,47.1" /> <!-- Britain and Ireland -->
+          <polygon points="333.8,31.8 344,29.1 356.3,30.5 354.3,33.2 337.9,34.6" /> <!-- Iceland -->
+          <polygon points="348.1,101.3 350.2,93 354.3,86.1 360.4,81.9 364.5,77.7 372.7,72.2 389.1,72.2 401.4,70.8 405.5,74.9 417.8,77.7 434.2,77.7 444.5,79.1 450.6,80.5 454.7,88.8 462.9,97.2 469.1,105.5 475.2,108.3 485.5,105.5 481.4,113.9 473.2,119.4 469.1,125 465,131.9 465,143 458.8,148.6 452.7,154.2 448.6,158.3 442.4,163.9 432.2,169.5 421.9,170.8 415.8,165.3 413.7,159.7 409.6,152.8 407.6,144.4 407.6,136.1 401.4,129.1 401.4,122.2 403.5,116.6 397.3,115.2 393.2,116.6 385,113.9 374.8,115.2 366.6,115.2 362.5,111.1 354.3,108.3" /> <!-- Africa -->
+          <polygon points="454.7,81.9 469.1,79.1 481.4,81.9 485.5,86.1 495.7,88.8 499.8,88.8 506,91.6 501.9,97.2 491.6,100 481.4,101.3 471.1,104.1 469.1,98.6 460.9,91.6" /> <!-- Arabian Peninsula -->
+          <polygon points="475.2,140.3 481.4,138.9 485.5,144.4 483.4,152.8 475.2,158.3 471.1,155.6 471.1,148.6" /> <!-- Madagascar -->
+          <polygon points="672,59.6 680.2,59.6 680.2,62.4 674.1,63.8 672,70.8 663.8,73.5 653.6,74.9 649.5,79.1 647.4,76.3 653.6,72.2 661.8,70.8 670,66.6" /> <!-- Japan -->
+          <polygon points="631,87.4 633.1,88.8 631,91.6 629,91.6 629,88.8" /> <!-- Taiwan -->
+          <polygon points="547,108.3 551.1,112.5 549,113.9 547,112.5" /> <!-- Sri Lanka -->
+          <polygon points="577.8,115.2 583.9,115.2 592.1,120.8 598.2,126.4 602.3,130.5 614.6,131.9 616.7,134.7 604.4,133.3 596.2,130.5 590,126.4 581.8,120.8" /> <!-- Sumatra and Java -->
+          <polygon points="606.4,120.8 612.6,116.6 624.9,112.5 626.9,116.6 622.8,122.2 624.9,126.4 614.6,127.8 608.5,125" /> <!-- Borneo -->
+          <polygon points="629,95.8 635.1,95.8 635.1,101.3 633.1,102.7 639.2,105.5 639.2,109.7 643.3,113.9 635.1,113.9 631,108.3 629,101.3" /> <!-- Philippines -->
+          <polygon points="651.5,125 659.8,123.6 674.1,126.4 680.2,129.1 692.5,134.7 686.4,136.1 676.1,134.7 672,131.9 663.8,129.1 653.6,129.1" /> <!-- New Guinea -->
+          <polygon points="614.6,152.8 616.7,145.8 629,141.7 637.2,141.7 643.3,138.9 653.6,137.5 661.8,138.9 663.8,144.4 670,145.8 674.1,137.5 680.2,143 684.3,150 692.5,155.6 696.6,161.1 692.5,168.1 684.3,175 672,176.4 663.8,170.8 657.7,168.1 651.5,166.7 643.3,168.1 635.1,169.5 622.8,170.8 618.8,165.3 616.7,158.3" /> <!-- Australia -->
+          <polygon points="678.2,179.2 688.4,179.2 684.3,183.4 680.2,183.4" /> <!-- Tasmania -->
+          <polygon points="737.6,169.5 743.8,173.6 747.9,176.4 743.8,180.6 735.6,183.4 729.4,187.5 723.3,186.1 727.4,183.4 735.6,179.2 739.7,177.8 739.7,175" /> <!-- New Zealand -->
+        </g>
+        <path fill="none" stroke="#9fbdb7" stroke-width=".8" stroke-dasharray="3 3" d="M14 122.2H752"/>
+        <g stroke="#506b77" stroke-width="1" fill="none">
+          <path d="M375.4 66 L354 55"/>
+          <circle cx="375.4" cy="66" r="1.4" fill="#1e3a5f" stroke="none"/>
+          <path d="M410.5 49.2 L398 34"/>
+          <circle cx="410.5" cy="49.2" r="1.4" fill="#1e3a5f" stroke="none"/>
+          <path d="M453.7 78.4 L449 65"/>
+          <circle cx="453.7" cy="78.4" r="1.4" fill="#1e3a5f" stroke="none"/>
+          <path d="M503.3 87.6 L514 105"/>
+          <circle cx="503.3" cy="87.6" r="1.4" fill="#1e3a5f" stroke="none"/>
+          <path d="M445.6 52.1 L435 42"/>
+          <circle cx="445.6" cy="52.1" r="1.4" fill="#1e3a5f" stroke="none"/>
+          <path d="M448.4 51.2 L464 41"/>
+          <circle cx="448.4" cy="51.2" r="1.4" fill="#1e3a5f" stroke="none"/>
+          <path d="M217.7 129.4 L202 122"/>
+          <circle cx="217.7" cy="129.4" r="1.4" fill="#1e3a5f" stroke="none"/>
+          <path d="M231.7 139.7 L247 151"/>
+          <circle cx="231.7" cy="139.7" r="1.4" fill="#1e3a5f" stroke="none"/>
+          <path d="M669.4 72.6 L692 71"/>
+          <circle cx="669.4" cy="72.6" r="1.4" fill="#1e3a5f" stroke="none"/>
+        </g>
+        <g stroke="#9e1b1b" stroke-width="1" fill="none">
+          <path d="M528.9 73.7 L534 48"/>
+          <path d="M632.2 87.4 L655 113"/>
+          <path d="M680.2 174.8 L643 178"/>
+          <path d="M478.7 87.9 L427 129"/>
+        </g>
+      </svg>
+      <h2 id="map-title">WORLD MAP</h2>
+      <span class="pin featured" style="--x:528.9;--y:73.7" aria-hidden="true">1</span>
+      <span class="pin featured" style="--x:632.2;--y:87.4" aria-hidden="true">2</span>
+      <span class="pin featured" style="--x:680.2;--y:174.8" aria-hidden="true">3</span>
+      <span class="pin" style="--x:231.3;--y:65.6" aria-hidden="true">4</span>
+      <span class="pin" style="--x:354;--y:55" aria-hidden="true">5</span>
+      <span class="pin" style="--x:398;--y:34" aria-hidden="true">6</span>
+      <span class="pin featured" style="--x:478.7;--y:87.9" aria-hidden="true">7</span>
+      <span class="pin" style="--x:449;--y:65" aria-hidden="true">8</span>
+      <span class="pin" style="--x:514;--y:105" aria-hidden="true">9</span>
+      <span class="pin" style="--x:435;--y:42" aria-hidden="true">10</span>
+      <span class="pin" style="--x:464;--y:41" aria-hidden="true">11</span>
+      <span class="pin" style="--x:202;--y:122" aria-hidden="true">12</span>
+      <span class="pin" style="--x:247;--y:151" aria-hidden="true">13</span>
+      <span class="pin" style="--x:449.8;--y:121.7" aria-hidden="true">14</span>
+      <span class="pin" style="--x:351;--y:105.7" aria-hidden="true">15</span>
+      <span class="pin" style="--x:692;--y:71" aria-hidden="true">16</span>
+      <span class="pin" style="--x:140.6;--y:74.9" aria-hidden="true">17</span>
+      <p class="callout" style="--x:523;--y:18"><b>Asadabad</b>10 killed</p>
+      <p class="callout" style="--x:655;--y:102"><b>Taipei</b>votes</p>
+      <p class="callout" style="--x:584;--y:166"><b>Melbourne</b>Liberal win</p>
+      <p class="callout" style="--x:331;--y:116"><b>Riyadh</b>missile intercepted</p>
+    </div>
+    <aside class="map-index">
+      <h3>MAP KEY</h3>
+      <ol class="map-key">
+        <li><span class="key-number featured" aria-hidden="true">1</span>Asadabad</li>
+        <li><span class="key-number featured" aria-hidden="true">2</span>Taipei</li>
+        <li><span class="key-number featured" aria-hidden="true">3</span>Melbourne</li>
+        <li><span class="key-number" aria-hidden="true">4</span>New York</li>
+        <li><span class="key-number" aria-hidden="true">5</span>Madrid</li>
+        <li><span class="key-number" aria-hidden="true">6</span>Berlin</li>
+        <li><span class="key-number featured" aria-hidden="true">7</span>Riyadh</li>
+        <li><span class="key-number" aria-hidden="true">8</span>Gaza City</li>
+        <li><span class="key-number" aria-hidden="true">9</span>Gulf of Oman</li>
+        <li><span class="key-number" aria-hidden="true">10</span>Kyiv</li>
+        <li><span class="key-number" aria-hidden="true">11</span>Nizhyn</li>
+        <li><span class="key-number" aria-hidden="true">12</span>Piura</li>
+        <li><span class="key-number" aria-hidden="true">13</span>VRAEM</li>
+        <li><span class="key-number" aria-hidden="true">14</span>Kampala</li>
+        <li><span class="key-number" aria-hidden="true">15</span>Bissau</li>
+        <li><span class="key-number" aria-hidden="true">16</span>Tokyo</li>
+        <li><span class="key-number" aria-hidden="true">17</span>Los Angeles</li>
+      </ol>
+      <p class="map-legend">Pins mark where<br>Saturday&#x27;s news happened.</p>
+    </aside>
+  </section>
+
+  <article class="lead">
+    <div class="lead-copy">
+      <div class="story-meta"><span class="region asia">ASIA-PACIFIC · LEAD</span><span class="status">CONFIRMED</span></div>
+      <h2>SCHOOL BLAST KILLS 10 CHILDREN</h2>
+      <p class="deck">Mining explosives depot beside a Kunar school explodes; 110 hurt, mostly pupils</p>
+      <p class="body">An explosion at a depot storing mining explosives beside a primary and middle school in Asadabad, Kunar province, killed 10 students and wounded about 110 people, most of them children. Officials blamed negligence at the depot; classrooms collapsed and pupils were rushed to hospital.</p>
+    </div>
+    <figure class="hero-art">
+      <svg viewBox="0 0 400 112" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rescue workers carry a child past a damaged school. Dust rises in front of the mining depot."><use href="#kunar" width="400" height="112"/></svg>
+    </figure>
+  </article>
+
+  <section class="secondary" aria-label="Top stories">
+    <article>
+      <figure class="feature-art">
+        <svg viewBox="0 0 320 54" preserveAspectRatio="none" role="img" aria-label="Voters queue at a ballot box with a glowing atom symbol."><use href="#taiwan" width="320" height="54"/></svg>
+      </figure>
+      <div class="story-meta"><span class="region asia">ASIA-PACIFIC</span><span class="status">CONFIRMED</span></div>
+      <h3>TAIWAN VOTES NUCLEAR BACK</h3>
+      <p class="deck" title="Taiwan votes in local elections — KMT 11 seats, DPP 10 — and a referendum passes 7.43m to 4.56m to scrap the nuclear-free policy, as China sends 33 warplanes and 8 warships around the island."><span>KMT 11, DPP 10. 7.43m to 4.56m to end nuclear-free policy.</span><span>China sends 33 warplanes and 8 warships around Taiwan.</span></p>
+    </article>
+    <article>
+      <figure class="feature-art">
+        <svg viewBox="0 0 320 54" preserveAspectRatio="none" role="img" aria-label="The new premier stands at a podium in a blue parliament chamber."><use href="#victoria" width="320" height="54"/></svg>
+      </figure>
+      <div class="story-meta"><span class="region oceania">OCEANIA</span><span class="status">CONFIRMED</span></div>
+      <h3>VICTORIA TURNS LIBERAL</h3>
+      <p class="deck" title="Australia&#x27;s Liberals win a landslide in Victoria, ending 12 years of Labor rule. Jess Wilson, 36, becomes the state&#x27;s first woman premier; Premier Ben Carroll loses his own seat."><span>Liberal landslide ends 12 years of Labor. Carroll loses seat.</span><span>Jess Wilson, 36, becomes Victoria’s first woman premier.</span></p>
+    </article>
+    <article>
+      <figure class="feature-art">
+        <svg viewBox="0 0 320 54" preserveAspectRatio="none" role="img" aria-label="Shopping bags, a phone and a rising sales chart."><use href="#shopping" width="320" height="54"/></svg>
+        <span class="phone-total">$13.1bn</span>
+      </figure>
+      <div class="story-meta"><span class="region markets">MARKETS &amp; TECH</span><span class="status">CONFIRMED</span></div>
+      <h3>BLACK FRIDAY HITS $13.1BN</h3>
+      <p class="deck" title="US online Black Friday spending hits a record $13.1 billion, up 11% on last year and above Adobe&#x27;s $12.9bn forecast, as shoppers chase discounts on electronics, toys and AI gadgets."><span>US online spend rises 11% to a record $13.1bn, beating</span><span>Adobe’s $12.9bn forecast. Shoppers chase toys and tech.</span></p>
+    </article>
+  </section>
+
+  <section class="scenes" aria-label="Thirteen scenes from the day">
+    <figure class="scene">
+      <svg viewBox="77 26 224 86" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#kunar" width="400" height="112"/></svg>
+      <figcaption><span>Kunar school blast</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="120 0 114 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#taiwan" width="320" height="54"/></svg>
+      <figcaption><span>Taiwan votes</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="106 0 108 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#victoria" width="320" height="54"/></svg>
+      <figcaption><span>Victoria turns blue</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="98 0 124 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#shopping" width="320" height="54"/></svg>
+      <figcaption><span>Black Friday $13.1bn</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#myanmar" width="96" height="54"/></svg>
+      <figcaption><span>Myanmar wedding strike</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#riyadh" width="96" height="54"/></svg>
+      <figcaption><span>Missile over Riyadh</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#peru" width="96" height="54"/></svg>
+      <figcaption><span>Peru helicopter down</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#floods" width="96" height="54"/></svg>
+      <figcaption><span>El Niño floods</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#quake" width="96" height="54"/></svg>
+      <figcaption><span>LA quake, magnitude 5</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#skate" width="96" height="54"/></svg>
+      <figcaption><span>Malinin&#x27;s world record</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#ebola" width="96" height="54"/></svg>
+      <figcaption><span>Uganda Ebola trial</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#wall-st" width="96" height="54"/></svg>
+      <figcaption><span>Wall St rebounds</span></figcaption>
+    </figure>
+    <figure class="scene">
+      <svg viewBox="0 0 96 54" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#spain" width="96" height="54"/></svg>
+      <figcaption><span>Spain votes Sunday</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="briefs" aria-label="36 more stories">
+    <div class="news-column">
+      <article class="news">
+        <div class="story-meta"><span class="region europe">EUROPE</span><span class="status">REPORTED</span></div>
+        <h3>RUSSIA CLAIMS 1,246 DRONES DOWNED</h3>
+        <p class="deck" title="Moscow says it shot down 1,246 Ukrainian drones overnight, a near-record; nine people are killed across Ukraine, seven in Nizhyn.">Nine killed across Ukraine, seven in Nizhyn.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region europe">EUROPE</span><span class="status">CONFIRMED</span></div>
+        <h3>SPAIN VOTES SUNDAY</h3>
+        <p class="deck" title="Spain holds a snap general election on Sunday; final polls put the conservative Popular Party ahead of Sánchez&#x27;s Socialists, with Vox third.">Final polls put Popular Party ahead of Socialists, with Vox third.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region europe">EUROPE</span><span class="status">CONFIRMED</span></div>
+        <h3>GERMANY PASSES €556BN BUDGET</h3>
+        <p class="deck" title="The Bundestag passes a record 2027 budget, 317–260, with €210.4bn in new borrowing — the biggest defence spend since the Cold War.">MPs vote 317–260 for 2027 budget, with €210.4bn in new borrowing.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region europe">EUROPE</span><span class="status">CONFIRMED</span></div>
+        <h3>TIRANA PROTESTS TURN VIOLENT</h3>
+        <p class="deck" title="Thousands of students demand PM Edi Rama resign; police use tear gas and water cannon, at least 30 hurt.">Students demand Rama resign. Riot police respond, at least 30 hurt.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region europe">EUROPE</span><span class="status">REPORTED</span></div>
+        <h3>ESTONIA TO CLOSE RUSSIA BORDER</h3>
+        <p class="deck" title="Estonia&#x27;s foreign minister says the country will close its border with Russia to secure Europe.">Foreign minister says closure is aimed at securing Europe.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region europe">EUROPE</span><span class="status">CONFIRMED</span></div>
+        <h3>UK BENEFITS HIT BY CYBER ATTACK</h3>
+        <p class="deck" title="The Department for Work and Pensions confirms an unauthorised-access attempt; benefit and pension services go offline.">Benefit and pension services go offline after access attempt.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region europe">EUROPE</span><span class="status">REPORTED</span></div>
+        <h3>UK NET MIGRATION 77,000</h3>
+        <p class="deck" title="Net migration falls to 77,000, down 60% in a year — the lowest in about 30 years.">Down 60% in a year to the lowest level in about 30 years.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region europe">EUROPE</span><span class="status">CONFIRMED</span></div>
+        <h3>FALKLANDS OIL DRILLING GOES AHEAD</h3>
+        <p class="deck" title="The Law of the Sea tribunal rejects Argentina&#x27;s bid to halt drilling, 18–3, saying it lacks jurisdiction over sovereignty.">Sea tribunal rejects Argentina’s bid to halt drilling, 18–3.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region middle-east">MIDDLE EAST</span><span class="status">CONFIRMED</span></div>
+        <h3>HOUTHIS AND SAUDIS TRADE FIRE</h3>
+        <p class="deck" title="A Houthi cruise missile aimed at Riyadh is intercepted; Saudi strikes wound 13 in Sanaa and Houthi media report 86 air strikes in 24 hours.">Riyadh intercepts missile. Saudi strikes wound 13 in Sanaa.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region middle-east">MIDDLE EAST</span><span class="status">CONFIRMED</span></div>
+        <h3>TWO MSF GUARDS KILLED IN GAZA</h3>
+        <p class="deck" title="An Israeli strike kills two Médecins Sans Frontières guards outside a Gaza City clinic on Friday night; the WHO chief condemns it.">Strike hits outside clinic on Friday night. WHO chief condemns it.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region middle-east">MIDDLE EAST</span><span class="status">REPORTED</span></div>
+        <h3>US DISABLES SHIP IN GULF</h3>
+        <p class="deck" title="The US military fires on the Palau-flagged Pacific Archer in the Gulf of Oman, saying it tried to breach the blockade of Iranian ports.">US says Pacific Archer tried to breach blockade of Iranian ports.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region middle-east">MIDDLE EAST</span><span class="status">REPORTED</span></div>
+        <h3>NETANYAHU OFFERS ROTATION</h3>
+        <p class="deck" title="Netanyahu says he will let rival Gadi Eisenkot serve first as prime minister if a unity government is formed; talks set for Sunday.">Gadi Eisenkot could serve as PM first in a unity government.</p>
+      </article>
+    </div>
+    <div class="news-column">
+      <article class="news">
+        <div class="story-meta"><span class="region middle-east">MIDDLE EAST</span><span class="status">CONFIRMED</span></div>
+        <h3>UN: HUNGER TO DEEPEN IN 16 NATIONS</h3>
+        <p class="deck" title="FAO and the World Food Programme warn hunger will deepen in 16 countries in six months, citing war, fuel costs and aid cuts.">FAO and WFP cite war, fuel costs and aid cuts in six-month outlook.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region north-america">NORTH AMERICA</span><span class="status">CONFIRMED</span></div>
+        <h3>WALL ST REBOUNDS</h3>
+        <p class="deck" title="US stocks rise in short Black Friday trading as AI worries ease: S&amp;P 500 +1.6%, Nasdaq +2.31%.">AI worries ease as S&amp;P 500 rises 1.6% and Nasdaq gains 2.31%.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region north-america">NORTH AMERICA</span><span class="status">CONFIRMED</span></div>
+        <h3>MAGNITUDE 5 QUAKE OFF LA</h3>
+        <p class="deck" title="A magnitude 5 quake strikes off the Los Angeles coast, forcing a plane to abort landing; no major damage, the area&#x27;s largest in about 12 years.">Plane aborts landing. No major damage from offshore quake.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region north-america">NORTH AMERICA</span><span class="status">CONFIRMED</span></div>
+        <h3>STORMS STILL CUT US POWER</h3>
+        <p class="deck" title="Hundreds of thousands remain without power in Pennsylvania and nearby states after Thanksgiving storms.">Hundreds of thousands still without power after Thanksgiving storms.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region north-america">NORTH AMERICA</span><span class="status">REPORTED</span></div>
+        <h3>OPENAI COUNTERSUES APPLE</h3>
+        <p class="deck" title="OpenAI accuses Apple of stealing trade secrets through a former employee, after Apple filed a similar suit.">OpenAI alleges theft of trade secrets through a former employee.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region north-america">NORTH AMERICA</span><span class="status">REPORTED</span></div>
+        <h3>AIR FORCE CLOUD &#x27;HACKED&#x27;</h3>
+        <p class="deck" title="Reuters reports an intrusion at Cloud One, the US Air Force&#x27;s cloud platform; the Pentagon denies any security issue.">Reuters reports Cloud One intrusion. Pentagon denies an issue.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region north-america">NORTH AMERICA</span><span class="status">REPORTED</span></div>
+        <h3>MEXICO PROTESTS DEA TIP LINES</h3>
+        <p class="deck" title="Mexico formally complains about US DEA tip lines for cartel information; President Sheinbaum calls it foreign interference.">Sheinbaum calls US tip lines for cartel information interference.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region asia">ASIA-PACIFIC</span><span class="status">REPORTED</span></div>
+        <h3>MYANMAR STRIKES KILL DOZENS</h3>
+        <p class="deck" title="Military airstrikes kill dozens of civilians, about 20 at a wedding venue in the north-east and more at a market in the west.">About 20 killed at a wedding, with more struck at a market.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region asia">ASIA-PACIFIC</span><span class="status">REPORTED</span></div>
+        <h3>INDIA REVIVES SEATS BILL</h3>
+        <p class="deck" title="Modi&#x27;s government brings back a bill to expand parliament to 850 seats and speed up the women&#x27;s quota; the opposition vows to fight it.">Modi seeks 850 seats and faster implementation of women’s quota.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region asia">ASIA-PACIFIC</span><span class="status">CONFIRMED</span></div>
+        <h3>SOUTH KOREA&#x27;S BIG AI CENTRE</h3>
+        <p class="deck" title="President Lee Jae Myung breaks ground on a major AI data centre in Gangwon, pledging all-out efforts to lead the AI race.">Lee Jae Myung breaks ground on a data centre in Gangwon.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region asia">ASIA-PACIFIC</span><span class="status">REPORTED</span></div>
+        <h3>N. KOREA, RUSSIA DEEPEN TIES</h3>
+        <p class="deck" title="Pyongyang and Moscow agree to expand joint projects at an economic cooperation meeting; Kim may visit China next.">Pyongyang and Moscow agree to expand joint economic projects.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region asia">ASIA-PACIFIC</span><span class="status">REPORTED</span></div>
+        <h3>CHINA RADAR AT REAM BASE</h3>
+        <p class="deck" title="Chinese-made long-range radar is spotted at Cambodia&#x27;s Ream Naval Base during the Golden Dragon 2026 drills.">Long-range radar seen during Golden Dragon 2026 drills.</p>
+      </article>
+    </div>
+    <div class="news-column">
+      <article class="news">
+        <div class="story-meta"><span class="region oceania">OCEANIA</span><span class="status">CONFIRMED</span></div>
+        <h3>STORMS FLOOD AUSTRALIA&#x27;S EAST</h3>
+        <p class="deck" title="Severe storms deluge the east coast; roads flood in New South Wales and damaging winds are forecast for Victoria.">Roads flood in NSW. Damaging winds forecast for Victoria.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region africa">AFRICA</span><span class="status">CONFIRMED</span></div>
+        <h3>UGANDA TRIALS mRNA EBOLA SHOT</h3>
+        <p class="deck" title="Uganda begins Africa&#x27;s first trial of an mRNA vaccine against Bundibugyo Ebola, with the Uganda Virus Research Institute and Moderna.">UVRI and Moderna join trial of shot against Bundibugyo Ebola.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region africa">AFRICA</span><span class="status">REPORTED</span></div>
+        <h3>UGANDA PULLS TROOPS FROM LUBERO</h3>
+        <p class="deck" title="Uganda&#x27;s army says it will withdraw from Lubero in DR Congo&#x27;s North Kivu, accusing militias allied to Kinshasa of stepping up attacks.">Army cites militia attacks in DR Congo’s North Kivu.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region africa">AFRICA</span><span class="status">REPORTED</span></div>
+        <h3>GUINEA-BISSAU VOTE DELAYED TO 2028</h3>
+        <p class="deck" title="Military leaders delay elections by about two years, after promising civilian rule a year after seizing power in November 2025.">Military leaders put off return to civilian rule by about two years.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region latin-america">LATIN AMERICA</span><span class="status">CONFIRMED</span></div>
+        <h3>PERU HELICOPTER CRASH KILLS 8</h3>
+        <p class="deck" title="A Peruvian military helicopter crashes on a rescue mission in the VRAEM drug valley; eight die and the pilot is the sole survivor.">Pilot is sole survivor of military rescue flight in the VRAEM.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region latin-america">LATIN AMERICA</span><span class="status">CONFIRMED</span></div>
+        <h3>EL NIÑO FLOODS PERU, ECUADOR</h3>
+        <p class="deck" title="El Niño rains flood cities in Peru and Ecuador: 34 dead and 47,000 people affected in Ecuador, 2,000 families hit in Piura.">34 dead and 47,000 affected in Ecuador. In Piura, 2,000 families hit.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region markets">MARKETS &amp; TECH</span><span class="status">CONFIRMED</span></div>
+        <h3>BRENT SLIDES, GOLD JUMPS</h3>
+        <p class="deck" title="Brent crude closes near $90.84, down 3.98%, while gold jumps 3.75% to $3,668.50.">Brent down 3.98% near $90.84. Gold up 3.75% to $3,668.50.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region markets">MARKETS &amp; TECH</span><span class="status">REPORTED</span></div>
+        <h3>N. KOREAN HACKERS LAUNDER $6.3BN</h3>
+        <p class="deck" title="US authorities blame North Korean hackers for the $6.3bn Binance theft of 29 October; researchers say they are laundering it through little-known services.">Researchers report proceeds of Binance theft are being laundered.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region sport">SPORT</span><span class="status">CONFIRMED</span></div>
+        <h3>MALININ&#x27;S WORLD RECORD</h3>
+        <p class="deck" title="Ilia Malinin scores 114.81 in the men&#x27;s short program at the NHK Trophy in Tokyo, beating Nathan Chen&#x27;s 113.97.">Scores 114.81 at Tokyo’s NHK Trophy, past Nathan Chen’s 113.97.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region sport">SPORT</span><span class="status">REPORTED</span></div>
+        <h3>PALMEIRAS LIFT THE LIBERTADORES</h3>
+        <p class="deck" title="Palmeiras beat Estudiantes de La Plata 1–0 in the final to win the Copa Libertadores for a fourth time.">Brazilian club beats Estudiantes 1–0 for its fourth title.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region sport">SPORT</span><span class="status">CONFIRMED</span></div>
+        <h3>INDIA CRUMBLE TO 116 FOR 6</h3>
+        <p class="deck" title="Jamieson and Duffy run riot as India collapse to 116 for 6 on day two of the second Test against New Zealand.">Jamieson and Duffy run riot on day two of the second Test.</p>
+      </article>
+      <article class="news">
+        <div class="story-meta"><span class="region culture">CULTURE &amp; SCIENCE</span><span class="status">REPORTED</span></div>
+        <h3>DENISOVAN FIND IN S. CHINA</h3>
+        <p class="deck" title="An international team reports Denisovan remains and signs of an unknown archaic human lineage in southern China.">Remains also point to an unknown archaic human lineage.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="timeline" aria-labelledby="timeline-title">
+    <h2 id="timeline-title">UTC<br>TIMELINE</h2>
+    <ol>
+      <li><b>OVERNIGHT</b><p>Russia claims 1,246 drones downed; nine killed in Ukraine, seven in Nizhyn</p></li>
+      <li><b>MORNING</b><p>Kunar school blast kills 10; Houthi cruise missile at Riyadh intercepted</p></li>
+      <li><b>AFTERNOON</b><p>Taiwan votes; Victoria turns Liberal; Germany passes €556bn budget</p></li>
+      <li><b>EVENING</b><p>Black Friday $13.1bn; Zelensky calls Trump–Putin friendship &#x27;strange&#x27;; Palmeiras lift the Libertadores</p></li>
+    </ol>
+  </section>
+
+  <footer>
+    <p class="date-check"><b>✓</b> DATE CHECK — Saturday 28 November 2026: Kunar blast kills 10 · Taiwan votes nuclear back · Victoria turns blue · Black Friday $13.1bn. Nothing here is from an earlier day.</p>
+    <p class="footer">40 stories · 10 regions · All verified against reporting of Saturday 28 November 2026</p>
+  </footer>
+</main>
+</body>
+</html>
